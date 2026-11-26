@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollSaude"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/layoutSaude"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloAcademia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Oryon Academy"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:id="@+id/txtTituloSaude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Questionário de Saúde"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtDescricaoSaude"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Responda às perguntas abaixo para conhecermos melhor suas necessidades."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Prática de atividade física -->
+
+        <TextView
+            android:id="@+id/txtAtividadeFisica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Você pratica atividade física atualmente?"
+            android:textColor="#222222"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgAtividadeFisica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbAtividadeSim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sim"/>
+
+            <RadioButton
+                android:id="@+id/rbAtividadeNao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Não"/>
+
+        </RadioGroup>
+
+        <!-- Restrições -->
+
+        <TextView
+            android:id="@+id/txtRestricoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Possui alguma restrição para atividades físicas?"
+            android:textColor="#222222"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgRestricoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbRestricaoSim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sim"/>
+
+            <RadioButton
+                android:id="@+id/rbRestricaoNao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Não"/>
+
+            <RadioButton
+                android:id="@+id/rbRestricaoNaoSei"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Não sei"/>
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/txtDescricaoRestricoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Se desejar, descreva alguma restrição ou necessidade:"
+            android:textColor="#222222"/>
+
+        <EditText
+            android:id="@+id/edtDescricaoRestricoes"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="Digite aqui..."
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:backgroundTint="#888888"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Experiência -->
+
+        <TextView
+            android:id="@+id/txtExperiencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Qual seu nível de experiência com exercícios?"
+            android:textColor="#222222"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgExperiencia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="25dp">
+
+            <RadioButton
+                android:id="@+id/rbIniciante"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Iniciante"/>
+
+            <RadioButton
+                android:id="@+id/rbIntermediario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Intermediário"/>
+
+            <RadioButton
+                android:id="@+id/rbAvancado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avançado"/>
+
+            <RadioButton
+                android:id="@+id/rbSemExperiencia"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sem experiência"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnContinuarSaude"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Continuar"
+            android:backgroundTint="#555555"/>
+
+    </LinearLayout>
+
+</ScrollView>

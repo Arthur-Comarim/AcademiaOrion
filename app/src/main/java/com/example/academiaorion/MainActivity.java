@@ -6,6 +6,7 @@ import android.app.DatePickerDialog;
 import android.widget.EditText;
 import android.widget.Button;
 import android.widget.Toast;
+import android.content.Intent;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -157,9 +158,12 @@ public class MainActivity extends AppCompatActivity {
             // Cadastro validado
             Toast.makeText(
                     MainActivity.this,
-                    "Dados validados com sucesso!",
-                    Toast.LENGTH_LONG
+                    "Cadastro validado com sucesso!",
+                    Toast.LENGTH_SHORT
             ).show();
+
+            Intent intent = new Intent(MainActivity.this, LoginActivity.class);
+            startActivity(intent);
 
         });
 

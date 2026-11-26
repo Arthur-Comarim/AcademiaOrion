@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollPlanos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/layoutPlanos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtTituloAcademia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Oryon Academy"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:id="@+id/txtTituloPlanos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Escolha seu plano"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Plano Básico -->
+
+        <LinearLayout
+            android:id="@+id/cardPlanoBasico"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/txtNomeBasico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plano Básico"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#222222"/>
+
+            <TextView
+                android:id="@+id/txtPrecoBasico"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 79,90 / mês"
+                android:textSize="18sp"
+                android:textColor="#444444"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnPlanoBasico"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Selecionar Plano"
+                android:backgroundTint="#555555"
+                android:layout_marginTop="15dp"/>
+
+        </LinearLayout>
+
+        <!-- Plano Intermediário -->
+
+        <LinearLayout
+            android:id="@+id/cardPlanoIntermediario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/txtNomeIntermediario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selecionar Plano"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#222222"/>
+
+            <TextView
+                android:id="@+id/txtPrecoIntermediario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 99,90 / mês"
+                android:textSize="18sp"
+                android:textColor="#444444"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnPlanoIntermediario"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Selecionar Plano"
+                android:backgroundTint="#555555"
+                android:layout_marginTop="15dp"/>
+
+        </LinearLayout>
+
+        <!-- Plano Premium -->
+
+        <LinearLayout
+            android:id="@+id/cardPlanoPremium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/txtNomePremium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plano Premium"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#222222"/>
+
+            <TextView
+                android:id="@+id/txtPrecoPremium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 129,90 / mês"
+                android:textSize="18sp"
+                android:textColor="#444444"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnPlanoPremium"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Escolher Premium"
+                android:backgroundTint="#555555"
+                android:layout_marginTop="15dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
