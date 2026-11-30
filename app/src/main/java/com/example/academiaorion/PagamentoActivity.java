@@ -2,6 +2,7 @@
 package com.example.academiaorion;
 
 import android.os.Bundle;
+import android.content.Intent;
 import android.widget.Button;
 import android.widget.RadioGroup;
 import android.widget.TextView;
@@ -18,11 +19,14 @@ public class PagamentoActivity extends AppCompatActivity {
 
     Button btnContinuarPagamento;
 
+    String plano;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_pagamento);
 
+        // Conectar elementos do XML
         txtPlanoSelecionado = findViewById(R.id.txtPlanoSelecionado);
         txtValorPlano = findViewById(R.id.txtValorPlano);
 
@@ -30,16 +34,16 @@ public class PagamentoActivity extends AppCompatActivity {
 
         btnContinuarPagamento = findViewById(R.id.btnContinuarPagamento);
 
-        // Recebe o plano escolhido anteriormente
-        String plano = getIntent().getStringExtra("planoSelecionado");
+        // Receber plano escolhido anteriormente
+        plano = getIntent().getStringExtra("planoSelecionado");
 
-        if (plano == null) {
+        if (plano == null || plano.isEmpty()) {
             plano = "Básico";
         }
 
         txtPlanoSelecionado.setText("Plano " + plano);
 
-        // Define o valor conforme o plano
+        // Definir valor conforme o plano
         switch (plano) {
 
             case "Intermediário":
@@ -55,6 +59,7 @@ public class PagamentoActivity extends AppCompatActivity {
                 break;
         }
 
+        // Botão continuar
         btnContinuarPagamento.setOnClickListener(v -> {
 
             int formaPagamento =
@@ -73,10 +78,23 @@ public class PagamentoActivity extends AppCompatActivity {
 
             Toast.makeText(
                     PagamentoActivity.this,
-                    "Forma de pagamento selecionada!",
+                    "Etapa demonstrativa concluída!",
                     Toast.LENGTH_SHORT
             ).show();
 
+            // Abrir a Home
+            Intent intent = new Intent(
+                    PagamentoActivity.this,
+                    HomeActivity.class
+            );
+
+            // Enviar o plano selecionado
+            intent.putExtra("planoSelecionado", plano);
+
+            startActivity(intent);
+
+            // Encerrar a tela de pagamento
+            finish();
         });
     }
 }

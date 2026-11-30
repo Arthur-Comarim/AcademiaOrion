@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView
-
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/scrollLogin"
     android:layout_width="match_parent"
@@ -26,6 +25,7 @@
             android:textSize="28sp"
             android:textStyle="bold"
             android:textColor="#222222"
+            android:fontFamily="serif"
             android:layout_marginTop="50dp"
             android:layout_marginBottom="50dp"/>
 
@@ -39,9 +39,10 @@
             android:textSize="26sp"
             android:textStyle="bold"
             android:textColor="#222222"
+            android:fontFamily="serif"
             android:layout_marginBottom="25dp"/>
 
-        <!-- Campo de e-mail -->
+        <!-- E-mail -->
 
         <TextView
             android:id="@+id/txtEmailLogin"
@@ -59,7 +60,7 @@
             android:backgroundTint="#888888"
             android:layout_marginBottom="20dp"/>
 
-        <!-- Campo de senha -->
+        <!-- Senha -->
 
         <TextView
             android:id="@+id/txtSenhaLogin"
@@ -75,9 +76,22 @@
             android:hint="Digite sua senha"
             android:inputType="textPassword"
             android:backgroundTint="#888888"
-            android:layout_marginBottom="30dp"/>
+            android:layout_marginBottom="8dp"/>
 
-        <!-- Botão entrar -->
+        <!-- Esqueci minha senha -->
+
+        <TextView
+            android:id="@+id/txtEsqueciSenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Esqueci minha senha"
+            android:textColor="#444444"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:padding="8dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Entrar -->
 
         <Button
             android:id="@+id/btnEntrar"
@@ -85,6 +99,17 @@
             android:layout_height="55dp"
             android:text="Entrar"
             android:backgroundTint="#555555"/>
+
+        <!-- Criar conta -->
+
+        <TextView
+            android:id="@+id/txtCriarConta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ainda não tem uma conta?"
+            android:textColor="#444444"
+            android:layout_marginTop="25dp"/>
+
 
     </LinearLayout>
 

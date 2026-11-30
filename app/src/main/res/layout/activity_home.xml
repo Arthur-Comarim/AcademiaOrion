@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootHome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE">
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <ScrollView
+        android:id="@+id/scrollHome"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="64dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/layoutHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- CABEÇALHO -->
+            <LinearLayout
+                android:id="@+id/layoutCabecalhoHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/txtLogoHome"
+                    android:layout_width="58dp"
+                    android:layout_height="58dp"
+                    android:background="@drawable/bg_logo_home"
+                    android:gravity="center"
+                    android:text="O"
+                    android:textColor="#FFFFFF"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txtNomeAcademiaHome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Oryon Academy"
+                        android:fontFamily="serif"
+                        android:textColor="#000000"
+                        android:textSize="25sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txtBoasVindas"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Olá, x! Tenha um bom treino."
+                        android:fontFamily="serif"
+                        android:textColor="#555555"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- METAS SEMANAIS -->
+            <TextView
+                android:id="@+id/txtTituloMetas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="14dp"
+                android:text="Metas Semanais"
+                android:fontFamily="serif"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/cardMetas"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_card_home"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:id="@+id/metaDia1"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia2"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia3"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia4"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia5"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia6"
+                    style="@style/MetaCirculoHome" />
+
+                <TextView
+                    android:id="@+id/metaDia7"
+                    style="@style/MetaCirculoHome" />
+
+            </LinearLayout>
+
+            <!-- EMPENHO -->
+            <TextView
+                android:id="@+id/txtTituloEmpenho"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginTop="20dp"
+                android:text="Empenho"
+                android:fontFamily="serif"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <FrameLayout
+                android:id="@+id/cardEmpenho"
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_grafico_home"
+                android:padding="12dp">
+
+                <View
+                    android:id="@+id/graficoEmpenho"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+
+            </FrameLayout>
+
+            <!-- CRONOGRAMA -->
+            <TextView
+                android:id="@+id/txtTituloCronograma"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_marginTop="18dp"
+                android:text="Cronograma"
+                android:fontFamily="serif"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/cardCronograma"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_cronograma_home"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/txtCronograma"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Seus próximos treinos aparecerão aqui."
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- RESUMO DO PLANO -->
+            <TextView
+                android:id="@+id/txtNomePlanoHome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:text="Plano: Básico"
+                android:fontFamily="serif"
+                android:textColor="#222222"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtStatusPlano"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Aguardando confirmação"
+                android:textColor="#555555"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BARRA INFERIOR -->
+    <LinearLayout
+        android:id="@+id/barraInferiorHome"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_gravity="bottom"
+        android:background="#777777"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnInicio"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="⌂"
+            android:textColor="#111111"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnMeusTreinos"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="🏋"
+            android:textSize="27sp" />
+
+        <TextView
+            android:id="@+id/btnMenu"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="☰"
+            android:textColor="#111111"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- FUNDO ESCURO DO MENU -->
+    <FrameLayout
+        android:id="@+id/fundoMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000"
+        android:clickable="true"
+        android:visibility="gone">
+
+        <!-- PAINEL LATERAL -->
+        <LinearLayout
+            android:id="@+id/painelMenu"
+            android:layout_width="250dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="end"
+            android:background="#B7B3B3"
+            android:clickable="true"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/btnAulas"
+                style="@style/ItemMenuHome"
+                android:text="Aulas" />
+
+            <TextView
+                android:id="@+id/btnConfiguracoes"
+                style="@style/ItemMenuHome"
+                android:text="Configurações" />
+
+            <TextView
+                android:id="@+id/btnAcessibilidade"
+                style="@style/ItemMenuHome"
+                android:text="Acessibilidade" />
+
+            <TextView
+                android:id="@+id/btnPagamentos"
+                style="@style/ItemMenuHome"
+                android:text="Pagamentos" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnFecharMenu"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="☰"
+                    android:textColor="#FFFFFF"
+                    android:textSize="30sp" />
+
+                <TextView
+                    android:id="@+id/btnSair"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sair"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

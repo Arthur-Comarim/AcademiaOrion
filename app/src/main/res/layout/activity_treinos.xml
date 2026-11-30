@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollTreinos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/layoutTreinos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtTituloAcademiaTreinos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Oryon Academy"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:layout_marginBottom="25dp"/>
+
+        <TextView
+            android:id="@+id/txtTituloTreinos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meus Treinos"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:id="@+id/txtDescricaoTreinos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confira sua programação de atividades."
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Treino A -->
+
+        <LinearLayout
+            android:id="@+id/cardTreinoA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/txtNomeTreinoA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Treino A - Membros superiores"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/txtExerciciosA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Supino\n• Remada\n• Desenvolvimento\n• Rosca"
+                android:textSize="15sp"
+                android:textColor="#444444"/>
+
+            <TextView
+                android:id="@+id/txtDiaTreinoA"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Segunda-feira"
+                android:textColor="#777777"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- Treino B -->
+
+        <LinearLayout
+            android:id="@+id/cardTreinoB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:id="@+id/txtNomeTreinoB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Treino B - Membros inferiores"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/txtExerciciosB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Agachamento\n• Leg press\n• Cadeira extensora\n• Mesa flexora"
+                android:textSize="15sp"
+                android:textColor="#444444"/>
+
+            <TextView
+                android:id="@+id/txtDiaTreinoB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Terça-feira"
+                android:textColor="#777777"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- Treino C -->
+
+        <LinearLayout
+            android:id="@+id/cardTreinoC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/txtNomeTreinoC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Treino C - Condicionamento"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/txtExerciciosC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Bicicleta ergométrica\n• Caminhada\n• Alongamento"
+                android:textSize="15sp"
+                android:textColor="#444444"/>
+
+            <TextView
+                android:id="@+id/txtDiaTreinoC"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Quarta-feira"
+                android:textColor="#777777"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVoltarHome"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Voltar para início"
+            android:backgroundTint="#555555"/>
+
+    </LinearLayout>
+
+</ScrollView>

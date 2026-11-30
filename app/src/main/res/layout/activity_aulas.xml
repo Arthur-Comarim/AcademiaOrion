@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollAulas"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A6A6A6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/layoutAulas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnVoltarAulas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#D9D9D9"
+            android:text="← Voltar"
+            android:textColor="#000000"
+            android:textAllCaps="false"
+            android:gravity="start|center_vertical"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nossas Aulas"
+            android:textColor="#000000"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Encontre a modalidade ideal para você."
+            android:textColor="#333333"
+            android:textSize="15sp"
+            android:gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <!-- Jiu-Jitsu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:id="@+id/txtJiuJitsu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jiu-Jitsu"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Técnica, disciplina e aprendizado."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Boxe -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtBoxe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Boxe"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aulas de técnica e condicionamento."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Capoeira -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtCapoeira"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Capoeira"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Movimento, cultura e ritmo."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Pilates -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtPilates"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilates"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Controle corporal e mobilidade."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Ginástica -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtGinastica"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ginástica"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Atividades em grupo e movimentos variados."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Musculação -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtMusculacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Musculação"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Treinamento de força com orientação."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Yoga -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtYoga"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Yoga"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Práticas de equilíbrio e concentração."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Spinning -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#6C6C6C"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:id="@+id/txtSpinning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Spinning"
+                android:textColor="#000000"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="serif"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aulas coletivas de bicicleta estacionária."
+                android:textColor="#333333"
+                android:textSize="14sp"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

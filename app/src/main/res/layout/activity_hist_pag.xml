@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A6A6A6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <Button
+            android:id="@+id/btnVoltarPagamentos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Voltar"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#333333"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pagamentos"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#171717"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consulte seu plano e suas mensalidades."
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Plano atual -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_home"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="MEU PLANO"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#777777"/>
+
+            <TextView
+                android:id="@+id/txtPlanoPagamento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Plano não informado"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="#171717"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mensalidade: valor demonstrativo"
+                android:textSize="14sp"
+                android:textColor="#555555"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Situação da mensalidade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card_home"
+            android:layout_marginBottom="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SITUAÇÃO DA MENSALIDADE"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#777777"/>
+
+            <TextView
+                android:id="@+id/txtStatusPagamento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aguardando confirmação"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#A66A00"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Os dados desta tela são ilustrativos e não representam uma cobrança real."
+                android:textSize="13sp"
+                android:textColor="#555555"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Histórico -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Histórico de pagamentos"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#171717"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Pagamento 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_card_home"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Novembro de 2026"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#171717"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pendente — exemplo"
+                android:textSize="14sp"
+                android:textColor="#A66A00"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Pagamento 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_card_home"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Outubro de 2026"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#171717"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pago — exemplo"
+                android:textSize="14sp"
+                android:textColor="#287A42"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Pagamento 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@drawable/bg_card_home"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Setembro de 2026"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#171717"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pago — exemplo"
+                android:textSize="14sp"
+                android:textColor="#287A42"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
