@@ -7,7 +7,7 @@ import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-public class PagamentosActivity extends AppCompatActivity {
+public class HistPagActivity extends AppCompatActivity {
 
     private Button btnVoltarPagamentos;
     private TextView txtPlanoPagamento;
@@ -16,7 +16,7 @@ public class PagamentosActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_pagamentos);
+        setContentView(R.layout.activity_hist_pag);
 
         // Identificando os componentes
         btnVoltarPagamentos = findViewById(R.id.btnVoltarPagamentos);

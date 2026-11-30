@@ -155,6 +155,17 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
 
+            // Salvar os dados do cadastro no dispositivo
+            android.content.SharedPreferences preferencias =
+                    getSharedPreferences("dados_usuario", MODE_PRIVATE);
+
+            preferencias.edit()
+                    .putString("nome", nome)
+                    .putString("cpf", cpfNumeros)
+                    .putString("email", email)
+                    .putString("senha", senha)
+                    .apply();
+
             // Cadastro validado
             Toast.makeText(
                     MainActivity.this,
@@ -162,7 +173,12 @@ public class MainActivity extends AppCompatActivity {
                     Toast.LENGTH_SHORT
             ).show();
 
-            Intent intent = new Intent(MainActivity.this, LoginActivity.class);
+            // Ir para a seleção de planos
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    PlanosActivity.class
+            );
+
             startActivity(intent);
 
         });

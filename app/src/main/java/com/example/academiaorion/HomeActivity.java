@@ -164,7 +164,7 @@ public class HomeActivity extends AppCompatActivity {
         });
 
         btnPagamentos.setOnClickListener(v -> {
-            Intent intent = new Intent(HomeActivity.this, PagamentosActivity.class);
+            Intent intent = new Intent(HomeActivity.this, HistPagActivity.class);
             startActivity(intent);
         });
 
