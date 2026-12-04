@@ -2,6 +2,7 @@
 package com.example.academiaorion;
 
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Path;
@@ -45,17 +46,27 @@ public class HomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
 
-        // 1. Conectar os elementos do XML
+
         inicializarComponentes();
 
-        // 2. Mostrar o plano selecionado
+
         carregarPlano();
 
-        // 3. Configurar os botões
+
         configurarNavegacao();
 
-        // 4. Desenhar o gráfico de empenho
+
         configurarGrafico();
+
+        TextView txtBoasVindas = findViewById(R.id.txtBoasVindas);
+
+        SharedPreferences preferencias = getSharedPreferences("dados_usuario", MODE_PRIVATE);
+
+        String nomeCompleto = preferencias.getString("nome", "Usuário");
+
+        String primeiroNome = nomeCompleto.trim().split("\\s+")[0];
+
+        txtBoasVindas.setText("Olá, " + primeiroNome + "!");
     }
 
     private void inicializarComponentes() {

@@ -1,7 +1,9 @@
+
 package com.example.academiaorion;
 
 import android.os.Bundle;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
@@ -16,7 +18,6 @@ public class LoginActivity extends AppCompatActivity {
 
     Button btnEntrar;
     TextView txtCriarConta;
-
     TextView txtEsqueciSenha;
 
     @Override
@@ -48,18 +49,45 @@ public class LoginActivity extends AppCompatActivity {
                 return;
             }
 
-            Toast.makeText(
-                    LoginActivity.this,
-                    "Login preenchido!",
-                    Toast.LENGTH_SHORT
-            ).show();
+            // Recuperar os dados cadastrados
+            SharedPreferences preferencias =
+                    getSharedPreferences("dados_usuario", MODE_PRIVATE);
 
-            Intent intent = new Intent(
-                    LoginActivity.this,
-                    HomeActivity.class
-            );
+            String emailSalvo = preferencias.getString("email", "");
+            String senhaSalva = preferencias.getString("senha", "");
 
-            startActivity(intent);
+            // Comparar os dados digitados
+            if (email.equalsIgnoreCase(emailSalvo)
+                    && senha.equals(senhaSalva)
+                    && !emailSalvo.isEmpty()) {
+
+                Toast.makeText(
+                        LoginActivity.this,
+                        "Login realizado com sucesso!",
+                        Toast.LENGTH_SHORT
+                ).show();
+
+                Intent intent = new Intent(
+                        LoginActivity.this,
+                        HomeActivity.class
+                );
+
+                intent.setFlags(
+                        Intent.FLAG_ACTIVITY_NEW_TASK |
+                                Intent.FLAG_ACTIVITY_CLEAR_TASK
+                );
+
+                startActivity(intent);
+
+            } else {
+
+                Toast.makeText(
+                        LoginActivity.this,
+                        "E-mail ou senha incorretos!",
+                        Toast.LENGTH_SHORT
+                ).show();
+
+            }
         });
 
         // Abrir cadastro
@@ -76,11 +104,11 @@ public class LoginActivity extends AppCompatActivity {
         // Recuperação de senha demonstrativa
         txtEsqueciSenha.setOnClickListener(v -> {
 
-            Toast.makeText(
+            Intent intent = new Intent(
                     LoginActivity.this,
-                    "Recuperação de senha em desenvolvimento.",
-                    Toast.LENGTH_SHORT
-            ).show();
+                    RecuperarSenhaActivity.class
+            );
+            startActivity(intent);
         });
     }
 }
