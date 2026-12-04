@@ -59,7 +59,7 @@
                 android:id="@+id/txtPrecoBasico"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="R$ 79,90 / mês"
+                android:text="R$ 49,90 / mês"
                 android:textSize="18sp"
                 android:textColor="#444444"
                 android:layout_marginTop="10dp"/>
@@ -98,7 +98,7 @@
                 android:id="@+id/txtPrecoIntermediario"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="R$ 99,90 / mês"
+                android:text="R$ 59,90 / mês"
                 android:textSize="18sp"
                 android:textColor="#444444"
                 android:layout_marginTop="10dp"/>
@@ -137,7 +137,7 @@
                 android:id="@+id/txtPrecoPremium"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="R$ 129,90 / mês"
+                android:text="R$ 79,90 / mês"
                 android:textSize="18sp"
                 android:textColor="#444444"
                 android:layout_marginTop="10dp"/>

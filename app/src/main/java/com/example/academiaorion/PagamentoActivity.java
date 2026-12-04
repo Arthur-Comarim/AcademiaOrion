@@ -14,9 +14,7 @@ public class PagamentoActivity extends AppCompatActivity {
 
     TextView txtPlanoSelecionado;
     TextView txtValorPlano;
-
     RadioGroup rgFormaPagamento;
-
     Button btnContinuarPagamento;
 
     String plano;
@@ -26,15 +24,11 @@ public class PagamentoActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_pagamento);
 
-        // Conectar elementos do XML
         txtPlanoSelecionado = findViewById(R.id.txtPlanoSelecionado);
         txtValorPlano = findViewById(R.id.txtValorPlano);
-
         rgFormaPagamento = findViewById(R.id.rgFormaPagamento);
-
         btnContinuarPagamento = findViewById(R.id.btnContinuarPagamento);
 
-        // Receber plano escolhido anteriormente
         plano = getIntent().getStringExtra("planoSelecionado");
 
         if (plano == null || plano.isEmpty()) {
@@ -43,58 +37,41 @@ public class PagamentoActivity extends AppCompatActivity {
 
         txtPlanoSelecionado.setText("Plano " + plano);
 
-        // Definir valor conforme o plano
         switch (plano) {
-
             case "Intermediário":
-                txtValorPlano.setText("R$ 99,90 / mês");
+                txtValorPlano.setText("R$ 59,90 / mês");
                 break;
 
             case "Premium":
-                txtValorPlano.setText("R$ 129,90 / mês");
+                txtValorPlano.setText("R$ 79,90 / mês");
                 break;
 
             default:
-                txtValorPlano.setText("R$ 79,90 / mês");
+                txtValorPlano.setText("R$ 49,90 / mês");
                 break;
         }
 
-        // Botão continuar
         btnContinuarPagamento.setOnClickListener(v -> {
 
-            int formaPagamento =
-                    rgFormaPagamento.getCheckedRadioButtonId();
+            int formaPagamento = rgFormaPagamento.getCheckedRadioButtonId();
 
             if (formaPagamento == -1) {
-
-                Toast.makeText(
-                        PagamentoActivity.this,
+                Toast.makeText(this,
                         "Escolha uma forma de pagamento!",
-                        Toast.LENGTH_SHORT
-                ).show();
-
+                        Toast.LENGTH_SHORT).show();
                 return;
             }
 
-            Toast.makeText(
-                    PagamentoActivity.this,
-                    "Etapa demonstrativa concluída!",
-                    Toast.LENGTH_SHORT
-            ).show();
+            Intent intent;
 
-            // Abrir a Home
-            Intent intent = new Intent(
-                    PagamentoActivity.this,
-                    HomeActivity.class
-            );
+            if (formaPagamento == R.id.rbPix) {
+                intent = new Intent(this, PixActivity.class);
+            } else {
+                intent = new Intent(this, CartaoActivity.class);
+            }
 
-            // Enviar o plano selecionado
             intent.putExtra("planoSelecionado", plano);
-
             startActivity(intent);
-
-            // Encerrar a tela de pagamento
-            finish();
         });
     }
 }

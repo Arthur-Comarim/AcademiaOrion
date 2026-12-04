@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Oryon Academy"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pagamento via Pix"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:id="@+id/txtPlanoPix"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plano Básico"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="#FFFFFF"/>
+
+        <ImageView
+            android:id="@+id/imgQrCode"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:contentDescription="QR Code demonstrativo"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Código Pix demonstrativo:\nORyON-DEMO-2026-PIX"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Esta é uma simulação. Não realize transferências."
+            android:textSize="13sp"
+            android:textColor="#555555"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <Button
+            android:id="@+id/btnSimularPix"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Simular pagamento"
+            android:backgroundTint="#555555"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>

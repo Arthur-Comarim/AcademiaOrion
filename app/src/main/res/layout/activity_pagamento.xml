@@ -80,7 +80,7 @@
                 android:id="@+id/txtValorPlano"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="R$ 79,90 / mês"
+                android:text="R$ 49,90 / mês"
                 android:textColor="#222222"
                 android:textStyle="bold"
                 android:textSize="24sp"

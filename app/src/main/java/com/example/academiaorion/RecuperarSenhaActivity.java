@@ -84,8 +84,8 @@ public class RecuperarSenhaActivity extends AppCompatActivity {
                         return;
                     }
 
-                    if (REMETENTE.equals("SEU_EMAIL_GMAIL") ||
-                            SENHA_APP.equals("SUA_SENHA_DE_APLICATIVO")) {
+                    if (REMETENTE.equals("EmailApp") ||
+                            SENHA_APP.equals("SenhaApp")) {
                         Toast.makeText(this,
                                 "Configure o Gmail no código primeiro!",
                                 Toast.LENGTH_LONG).show();
