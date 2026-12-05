@@ -60,7 +60,7 @@
                         android:id="@+id/txtBoasVindas"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Olá, x! Tenha um bom treino."
+                        android:text="Olá! Tenha um bom treino."
                         android:fontFamily="serif"
                         android:textColor="#555555"
                         android:textSize="12sp" />
@@ -68,140 +68,91 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- METAS SEMANAIS -->
+            <!-- CRONOGRAMA / PLANO DO USUÁRIO -->
             <TextView
-                android:id="@+id/txtTituloMetas"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="14dp"
-                android:text="Metas Semanais"
-                android:fontFamily="serif"
-                android:textColor="#000000"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <LinearLayout
-                android:id="@+id/cardMetas"
                 android:layout_width="match_parent"
-                android:layout_height="48dp"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_card_home"
-                android:gravity="center"
-                android:orientation="horizontal"
-                android:padding="5dp">
-
-                <TextView
-                    android:id="@+id/metaDia1"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia2"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia3"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia4"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia5"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia6"
-                    style="@style/MetaCirculoHome" />
-
-                <TextView
-                    android:id="@+id/metaDia7"
-                    style="@style/MetaCirculoHome" />
-
-            </LinearLayout>
-
-            <!-- EMPENHO -->
-            <TextView
-                android:id="@+id/txtTituloEmpenho"
-                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="14dp"
                 android:layout_marginTop="20dp"
-                android:text="Empenho"
+                android:text="Meu plano"
                 android:fontFamily="serif"
                 android:textColor="#000000"
-                android:textSize="18sp"
-                android:textStyle="bold" />
-
-            <FrameLayout
-                android:id="@+id/cardEmpenho"
-                android:layout_width="match_parent"
-                android:layout_height="145dp"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_grafico_home"
-                android:padding="12dp">
-
-                <View
-                    android:id="@+id/graficoEmpenho"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent" />
-
-            </FrameLayout>
-
-            <!-- CRONOGRAMA -->
-            <TextView
-                android:id="@+id/txtTituloCronograma"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="14dp"
-                android:layout_marginTop="18dp"
-                android:text="Cronograma"
-                android:fontFamily="serif"
-                android:textColor="#000000"
-                android:textSize="18sp"
+                android:textSize="20sp"
                 android:textStyle="bold" />
 
             <LinearLayout
                 android:id="@+id/cardCronograma"
                 android:layout_width="match_parent"
-                android:layout_height="130dp"
+                android:layout_height="wrap_content"
+                android:minHeight="120dp"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_cronograma_home"
                 android:orientation="vertical"
-                android:padding="12dp">
+                android:padding="16dp">
 
                 <TextView
                     android:id="@+id/txtCronograma"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Seus próximos treinos aparecerão aqui."
+                    android:text="Plano selecionado"
                     android:textColor="#FFFFFF"
                     android:textSize="14sp" />
 
+                <TextView
+                    android:id="@+id/txtNomePlanoHome"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Seu plano: Básico"
+                    android:textColor="#FFFFFF"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/txtStatusPlano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Plano selecionado"
+                    android:textColor="#EEEEEE"
+                    android:textSize="13sp"
+                    android:layout_marginTop="6dp" />
+
             </LinearLayout>
 
-            <!-- RESUMO DO PLANO -->
+            <!-- HISTÓRICO DE TREINOS -->
             <TextView
-                android:id="@+id/txtNomePlanoHome"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="18dp"
-                android:gravity="center"
-                android:text="Plano: Básico"
+                android:layout_marginStart="14dp"
+                android:layout_marginTop="24dp"
+                android:text="Histórico de treinos"
                 android:fontFamily="serif"
-                android:textColor="#222222"
-                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textSize="20sp"
                 android:textStyle="bold" />
 
-            <TextView
-                android:id="@+id/txtStatusPlano"
+            <!-- CARD EXTERNO CINZA -->
+            <LinearLayout
+                android:id="@+id/cardHistorico"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:gravity="center"
-                android:text="Aguardando confirmação"
-                android:textColor="#555555"
-                android:textSize="13sp" />
+                android:minHeight="130dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_cronograma_home"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- CARDS BRANCOS DOS TREINOS -->
+                <LinearLayout
+                    android:id="@+id/listaHistoricoTreinos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="4dp">
+
+                </LinearLayout>
+
+            </LinearLayout>
 
         </LinearLayout>
     </ScrollView>

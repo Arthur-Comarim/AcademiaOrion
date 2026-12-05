@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/scrollTreinos"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -19,9 +18,10 @@
             android:text="Oryon Academy"
             android:textSize="26sp"
             android:textStyle="bold"
+            android:fontFamily="serif"
             android:textColor="#222222"
             android:gravity="center"
-            android:layout_marginBottom="25dp"/>
+            android:layout_marginBottom="25dp" />
 
         <TextView
             android:layout_width="match_parent"
@@ -29,120 +29,111 @@
             android:text="Treino do dia"
             android:textSize="24sp"
             android:textStyle="bold"
+            android:fontFamily="serif"
             android:textColor="#222222"
-            android:layout_marginBottom="8dp"/>
+            android:layout_marginBottom="8dp" />
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Escolha o setor muscular que deseja visualizar."
-            android:textSize="14sp"
-            android:textColor="#555555"
-            android:layout_marginBottom="20dp"/>
-
-        <!-- Lista de setores -->
-
+        <!-- TELA INICIAL -->
         <LinearLayout
-            android:id="@+id/layoutSetores"
+            android:id="@+id/layoutInicio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF">
 
-            <Button
-                android:id="@+id/btnPeito"
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Peito"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
+                android:text="Prepare seu treino e acompanhe seu progresso."
+                android:textColor="#444444"
+                android:textSize="16sp"
+                android:layout_marginBottom="18dp" />
 
             <Button
-                android:id="@+id/btnCostas"
+                android:id="@+id/btnComecar"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Costas"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
-            <Button
-                android:id="@+id/btnOmbros"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Ombros"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
-            <Button
-                android:id="@+id/btnBiceps"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Bíceps"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
-            <Button
-                android:id="@+id/btnTriceps"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Tríceps"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
-            <Button
-                android:id="@+id/btnPernas"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Pernas"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
-            <Button
-                android:id="@+id/btnAbdomen"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Abdômen"
-                android:backgroundTint="#555555"
-                android:layout_marginBottom="10dp"/>
-
+                android:text="Começar treino"
+                android:backgroundTint="#555555" />
         </LinearLayout>
 
-        <!-- Área que mostra os exercícios -->
-
+        <!-- ESCOLHA DOS SETORES -->
         <LinearLayout
-            android:id="@+id/layoutExercicios"
+            android:id="@+id/layoutSetores"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:padding="18dp"
             android:background="#FFFFFF"
-            android:visibility="gone"
-            android:layout_marginTop="10dp">
+            android:visibility="gone">
 
             <TextView
-                android:id="@+id/txtTituloSetor"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:text="Quais áreas deseja treinar?"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#222222"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:id="@+id/listaSetores"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <Button
+                android:id="@+id/btnMontarTreino"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Montar meu treino"
+                android:backgroundTint="#555555"
+                android:layout_marginTop="15dp" />
+        </LinearLayout>
+
+        <!-- CHECKLIST -->
+        <LinearLayout
+            android:id="@+id/layoutChecklist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/txtTituloChecklist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Checklist do treino"
                 android:textSize="21sp"
                 android:textStyle="bold"
                 android:textColor="#222222"
-                android:layout_marginBottom="15dp"/>
+                android:layout_marginBottom="10dp" />
 
-            <TextView
-                android:id="@+id/txtListaExercicios"
+            <LinearLayout
+                android:id="@+id/listaExercicios"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textSize="16sp"
-                android:textColor="#444444"
-                android:lineSpacingExtra="8dp"/>
+                android:orientation="vertical" />
+
+            <Button
+                android:id="@+id/btnFinalizar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Finalizar treino"
+                android:backgroundTint="#333333"
+                android:enabled="false"
+                android:layout_marginTop="20dp" />
 
             <Button
                 android:id="@+id/btnVoltarSetores"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Voltar aos setores"
-                android:backgroundTint="#555555"
-                android:layout_marginTop="20dp"/>
-
+                android:backgroundTint="#777777"
+                android:layout_marginTop="8dp" />
         </LinearLayout>
 
         <Button
@@ -151,8 +142,7 @@
             android:layout_height="55dp"
             android:text="Voltar para início"
             android:backgroundTint="#333333"
-            android:layout_marginTop="20dp"/>
+            android:layout_marginTop="20dp" />
 
     </LinearLayout>
-
 </ScrollView>
